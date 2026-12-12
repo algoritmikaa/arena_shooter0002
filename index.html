@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arena Shooter — 2D-игра на Python</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0f121c;
+      color: #ebf0ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+      background-image:
+        linear-gradient(rgba(30,36,50,0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(30,36,50,0.5) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    h1 {
+      font-size: 64px;
+      color: #50a0ff;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      text-shadow: 0 0 20px rgba(80,160,255,0.5);
+    }
+    .subtitle {
+      color: #7a8aa0;
+      font-size: 20px;
+      margin-bottom: 40px;
+    }
+    .screenshot {
+      width: 100%;
+      max-width: 720px;
+      height: 300px;
+      background: #151925;
+      border: 2px solid #2d3750;
+      border-radius: 12px;
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: #4a5670;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      max-width: 720px;
+      margin-bottom: 40px;
+    }
+    .feature {
+      background: #1a1f30;
+      border: 1px solid #2d3750;
+      border-radius: 10px;
+      padding: 14px 22px;
+      font-size: 15px;
+      color: #b8c4dc;
+    }
+    .buttons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+    a.btn {
+      display: inline-block;
+      padding: 16px 36px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 600;
+      transition: all 0.2s;
+      border: 2px solid transparent;
+    }
+    a.btn-primary {
+      background: #2d6cdf;
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(45,108,223,0.4);
+    }
+    a.btn-primary:hover { background: #3d7cf0; transform: translateY(-2px); }
+    a.btn-secondary {
+      background: transparent;
+      color: #b8c4dc;
+      border-color: #2d3750;
+    }
+    a.btn-secondary:hover { background: #1a1f30; border-color: #50a0ff; color: #fff; }
+    footer {
+      margin-top: 60px;
+      color: #4a5670;
+      font-size: 14px;
+    }
+    footer a { color: #50a0ff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>🎮 ARENA SHOOTER</h1>
+  <p class="subtitle">2D-арена: волны врагов, боссы, прокачка и магазин</p>
+
+  <div class="screenshot">🖼️ Здесь будет скриншот игры</div>
+
+  <div class="features">
+    <div class="feature">🔫 4 вида оружия</div>
+    <div class="feature">👾 3 типа врагов</div>
+    <div class="feature">💀 Боссы в конце каждого уровня</div>
+    <div class="feature">💰 Магазин и прокачка</div>
+    <div class="feature">🎵 Процедурный звук</div>
+    <div class="feature">🎨 Без внешних ассетов</div>
+  </div>
+
+  <div class="buttons">
+    <a class="btn btn-primary"
+       href="https://github.com/ВАШ-ЛОГИН/arena-shooter/releases/latest">
+      ⬇️ Скачать для Windows (.exe)
+    </a>
+    <a class="btn btn-secondary"
+       href="https://github.com/ВАШ-ЛОГИН/arena-shooter">
+      📂 Исходный код
+    </a>
+  </div>
+
+  <footer>
+    Сделано на Python + pygame · <a href="https://github.com/ВАШ-ЛОГИН/arena-shooter">GitHub</a>
+  </footer>
+</body>
+</html>
